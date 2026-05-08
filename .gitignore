@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Test/cache artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Runtime outputs
+logs/
+output/
+data/output/*
+data/checkpoints/*
+data/results/*
+!data/output/.gitkeep
+!data/checkpoints/.gitkeep
+!data/results/.gitkeep
+
+# Local/private input data
+# Keep the sample CSV in git, but do not commit your private datasets.
+data/input/*
+!data/input/.gitkeep
+!data/input/sample_weather_timeseries.csv

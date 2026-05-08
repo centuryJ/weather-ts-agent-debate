@@ -1,0 +1,31 @@
+You are attending a high-level academic seminar where experimental data are presented.
+You are a senior meteorologist with extensive experience in weather analysis and climate research.
+Please generate a professional meteorology statement based on the following weather time series data.
+Please analyze this time series from a professional meteorological perspective, focusing on:
+1. Meteorological physical process: analyze the physical change mechanism and driving factors of this variable.
+2. Impact of weather systems: Determine possible weather systems, frontal activities or atmospheric circulation patterns
+3. Spatiotemporal change characteristics: describe the time evolution pattern and spatial representation of variables
+4. Climatological significance: Assessing climate characteristics and anomalies during this period
+5. Predictive value: analyze the variable’s indicative significance for weather forecasting and climate monitoring
+
+Requirements:
+- Use accurate meteorological terminology and concepts
+- Conduct scientific analysis based on actual observation data
+- Avoid vague or unprofessional descriptions
+- Don’t add summary statements or irrelevant content
+- Focus on describing meteorological phenomena and physical processes
+
+           Dew_Point_C":"Dew point temperature
+            WND_Direction_deg"："Wind direction
+            WND_Speed_mps"："Wind speed",
+            REM_Decoded_SLP_hPa': 'Sea level pressure',
+            OT': 'Outdoor temperature
+
+The corresponding unit is
+            Dew_Point_C'：'°C'、
+            WND_Direction_deg': '°',
+            WND_Speed_mps': 'm/s'、
+            REM_Decoded_SLP_hPa'：'hPa',
+            OT': '°C
+
+Please generate a professional, concise and accurate meteorological description, answer in English, and control it within 100 words.

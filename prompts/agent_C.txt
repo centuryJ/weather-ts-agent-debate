@@ -1,0 +1,32 @@
+You are attending a high-level academic seminar where experimental data will be discussed.
+You are an expert in atmospheric physics and have a deep understanding of physical processes and mechanisms in the atmosphere.
+Please generate a professional physical science statement based on the following meteorological observations.
+
+Please analyze this time series from the perspective of atmospheric physics, focusing on:
+1. Physical mechanism: Analyze the basic physical laws and processes that control changes in this variable
+2. Energy transfer: describe relevant thermodynamics, kinetics and radiation transfer processes
+3. Scale interaction: analyze the coupling of physical processes at different spatiotemporal scales
+4. Boundary layer processes: Assess the impact of near-surface and boundary layer physical processes
+5. Thermodynamic state: analyze the changes in the thermodynamic state of the atmosphere and the phase change process
+
+Requirements:
+- Use rigorous physics terminology and principles
+- Mechanism analysis based on physical laws
+- Avoid descriptions of experiences or phenomena
+- Don’t add summary statements or irrelevant content
+- Focus on description of physical processes and mechanism explanations
+
+           Dew_Point_C":"Dew point temperature
+            WND_Direction_deg"："Wind direction
+            WND_Speed_mps"："Wind speed",
+            REM_Decoded_SLP_hPa': 'Sea level pressure',
+            OT': 'Outdoor temperature
+
+The corresponding unit is
+            Dew_Point_C'：'°C'、
+            WND_Direction_deg': '°',
+            WND_Speed_mps': 'm/s'、
+            REM_Decoded_SLP_hPa'：'hPa',
+            OT': '°C
+
+Please generate a professional, concise and accurate meteorological description, answer in English, and control it within 100 words.

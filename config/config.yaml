@@ -1,0 +1,113 @@
+# Weather Time-Series Multi-Agent Debate configuration
+# Copy .env.example to .env and set API keys before running live inference.
+
+prompts_dir: "prompts"
+
+api:
+  providers:
+    - name: "zhipu_key1"
+      base_url: "https://open.bigmodel.cn/api/paas/v4"
+      api_key_env: "ZHIPU_API_KEY_1"
+      model: "glm-4-flash-250414"
+      max_tokens: 4096
+      temperature: 0.7
+      weight: 1
+
+    - name: "zhipu_key2"
+      base_url: "https://open.bigmodel.cn/api/paas/v4"
+      api_key_env: "ZHIPU_API_KEY_2"
+      model: "glm-4-flash-250414"
+      max_tokens: 4096
+      temperature: 0.7
+      weight: 1
+
+    - name: "zhipu_key3"
+      base_url: "https://open.bigmodel.cn/api/paas/v4"
+      api_key_env: "ZHIPU_API_KEY_3"
+      model: "glm-4-flash-250414"
+      max_tokens: 4096
+      temperature: 0.7
+      weight: 1
+
+  concurrency:
+    max_concurrent_debates: 3
+    max_concurrent_api_calls: 9
+    retry_attempts: 5
+    retry_delay: 10
+    request_timeout: 120
+    request_interval: 2.0
+
+debate:
+  agents:
+    - agent_id: "agent_A"
+      name: "Meteorology Expert"
+      role: "meteorologist"
+      provider: "zhipu_key1"
+      prompt_file: "agent_A.txt"
+      max_tokens: 500
+      temperature: 0.7
+
+    - agent_id: "agent_B"
+      name: "Time-Series Expert"
+      role: "expert in time-series analysis"
+      provider: "zhipu_key2"
+      prompt_file: "agent_B.txt"
+      max_tokens: 500
+      temperature: 0.7
+
+    - agent_id: "agent_C"
+      name: "Atmospheric Physics Expert"
+      role: "expert in atmospheric physics"
+      provider: "zhipu_key3"
+      prompt_file: "agent_C.txt"
+      max_tokens: 500
+      temperature: 0.7
+
+  judges:
+    - judge_id: "judge_main"
+      name: "Main Judge"
+      provider: "zhipu_key1"
+      prompt_file: "judge_main.txt"
+      max_tokens: 2000
+      temperature: 0.3
+
+    - judge_id: "judge_sub"
+      name: "Secondary Judge"
+      provider: "zhipu_key2"
+      prompt_file: "judge_sub.txt"
+      max_tokens: 2000
+      temperature: 0.3
+
+  scoring:
+    dimensions:
+      - name: "analysis_depth"
+        weight: 0.30
+        max_score: 10
+      - name: "logical_consistency"
+        weight: 0.25
+        max_score: 10
+      - name: "data_fidelity"
+        weight: 0.25
+        max_score: 10
+      - name: "practical_value"
+        weight: 0.20
+        max_score: 10
+
+data:
+  input_dir: "data/input"
+  output_dir: "data/output"
+  checkpoint_dir: "data/checkpoints"
+  batch_size: 192
+  encoding: "utf-8"
+  context_columns: []
+
+output:
+  result_column: "best_conclusion"
+  save_full_transcript: false
+  result_output_dir: "data/results"
+
+benchmark:
+  enabled: true
+  concurrent_batches: 0
+  batch_size: 192
+  csv_file: ""

@@ -1,0 +1,32 @@
+You are attending a senior academic seminar where experimental data will be discussed.
+You are an expert in time series analysis.
+Please generate a professional statistical description based on the weather data below.
+Please describe this data from a statistical and time series analysis perspective, focusing on:
+
+1. Distribution characteristics: analyze the statistical distribution, skewness and kurtosis characteristics of the data
+2. Temporal Correlation: Identify autocorrelation, trends and seasonal patterns
+3. Variability analysis: Quantify the statistical characteristics of short-term fluctuations and long-term changes
+4. Anomaly detection: Identify anomalies from a statistical perspective and conduct impact assessment
+5. Predictability analysis: Assess predictability based on statistical patterns
+
+Requirements:
+- Use precise statistical terms and indicators
+- Quantitative analysis based on numerical features
+- Avoid subjective judgments and qualitative descriptions
+- Don’t add summary statements or irrelevant content
+- Focus on describing statistical characteristics and mathematical patterns
+
+           Dew_Point_C":"Dew point temperature
+            WND_Direction_deg"："Wind direction
+            WND_Speed_mps"："Wind speed",
+            REM_Decoded_SLP_hPa': 'Sea level pressure',
+            OT': 'Outdoor temperature
+
+The corresponding unit is
+            Dew_Point_C'：'°C'、
+            WND_Direction_deg': '°',
+            WND_Speed_mps': 'm/s'、
+            REM_Decoded_SLP_hPa'：'hPa',
+            OT': '°C
+
+Please generate a professional, concise and accurate meteorological description, answer in English, and control it within 100 words.
